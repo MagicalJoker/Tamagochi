@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagochi 1975</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button id="inicioBoton" onclick="inicioTam()" class="mostrar">
+        Iniciar Tamagochi
+    </button>
+
+    <div id="stats" class="ocultar">
+        <p id="nombreTam">Nombre:</p>
+        <p id="energia">Energia: 10/10</p>
+        <p id="hambre">Hambre: 0/10</p>
+
+        <button onclick="jugar()">Jugar</button>
+        <button onclick="comer()">Comer</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
